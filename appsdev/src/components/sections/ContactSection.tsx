@@ -7,21 +7,70 @@ type ContactSectionProps = {
 export function ContactSection({ className }: ContactSectionProps) {
   return (
     <footer id="contact" className={cn("border-t border-slate-200 bg-white/80", className)}>
-      <div className="mx-auto flex max-w-5xl flex-col gap-6 px-6 py-10 text-sm text-slate-600 sm:flex-row sm:items-end sm:justify-between sm:px-8">
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Contact</p>
-          <h2 className="mt-2 text-2xl font-semibold text-slate-900">Let’s build something thoughtful together.</h2>
-          <p className="mt-3 max-w-xl text-base leading-7 text-slate-600">
-            I’m available for freelance projects, product work, and thoughtful web experiences that need clarity and care.
-          </p>
-        </div>
-        <div className="flex flex-col gap-2 sm:items-end">
-          <a href="mailto:mina@example.com" className="font-medium text-slate-700 transition hover:text-slate-900">
-            nanangbee9@gmail.com
-          </a>
-          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" className="font-medium text-slate-700 transition hover:text-slate-900">
-            LinkedIn
-          </a>
+      <div className="mx-auto max-w-5xl px-6 py-12 sm:px-8">
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.25fr]">
+          <div className="rounded-[1.75rem] border border-slate-200 bg-slate-50 p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Contact</p>
+            <h2 className="mt-4 text-3xl font-semibold text-slate-900">Let’s talk about your next project.</h2>
+            <p className="mt-5 text-base leading-8 text-slate-600">
+              I support startups and growing teams with polished frontend builds, thoughtful product interactions, and digital experiences that feel dependable.
+            </p>
+            <div className="mt-8 space-y-4 text-sm text-slate-700">
+              <div>
+                <p className="font-semibold text-slate-900">Email</p>
+                <a href="mailto:nanangbee9@gmail.com" className="text-slate-700 transition hover:text-slate-900">
+                  nanangbee9@gmail.com
+                </a>
+              </div>
+              <div>
+                <p className="font-semibold text-slate-900">LinkedIn</p>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" className="text-slate-700 transition hover:text-slate-900">
+                  linkedin.com/in/nanangbee
+                </a>
+              </div>
+              <div>
+                <p className="font-semibold text-slate-900">Availability</p>
+                <p className="text-slate-600">Open to project work and long-term collaborations.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="rounded-[1.75rem] border border-slate-200 bg-white p-8 shadow-sm">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Request time</p>
+            <h3 className="mt-4 text-2xl font-semibold text-slate-900">Send a quick message</h3>
+            <form className="mt-8 space-y-6" onSubmit={(event) => event.preventDefault()}>
+              <label className="block text-sm font-medium text-slate-700">
+                Name
+                <input
+                  type="text"
+                  placeholder="Your name"
+                  className="mt-3 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-100"
+                />
+              </label>
+              <label className="block text-sm font-medium text-slate-700">
+                Email
+                <input
+                  type="email"
+                  placeholder="you@example.com"
+                  className="mt-3 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-100"
+                />
+              </label>
+              <label className="block text-sm font-medium text-slate-700">
+                Message
+                <textarea
+                  placeholder="Tell me about your project"
+                  rows={5}
+                  className="mt-3 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-100"
+                />
+              </label>
+              <button
+                type="submit"
+                className="inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+              >
+                Send message
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </footer>

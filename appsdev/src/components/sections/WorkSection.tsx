@@ -17,10 +17,13 @@ export function WorkSection({ projects, className }: WorkSectionProps) {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Selected work</p>
-          <h2 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">Recent projects with a focused, modern feel.</h2>
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">Recent projects built for focus and clarity.</h2>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-slate-600">
+            Each project is designed to simplify complex ideas into easy-to-scan experiences with a polished finish.
+          </p>
         </div>
         <a href="/contact" className="text-sm font-medium text-slate-600 transition hover:text-slate-900">
-          Let&apos;s collaborate
+          Work with me
         </a>
       </div>
 
@@ -29,7 +32,7 @@ export function WorkSection({ projects, className }: WorkSectionProps) {
           <article key={project.title} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-6">
             <p className="text-sm font-medium uppercase tracking-[0.25em] text-slate-500">{project.meta}</p>
             <h3 className="mt-3 text-xl font-semibold text-slate-900">{project.title}</h3>
-            <p className="mt-3 text-sm leading-7 text-slate-600">{project.description}</p>
+            <p className="mt-4 text-sm leading-7 text-slate-600">{project.description}</p>
           </article>
         ))}
       </div>
