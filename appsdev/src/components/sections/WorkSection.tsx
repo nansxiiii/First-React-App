@@ -13,7 +13,7 @@ type WorkSectionProps = {
 
 export function WorkSection({ projects, className }: WorkSectionProps) {
   return (
-    <section className={cn("rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm lg:p-10", className)}>
+    <section className={cn("rounded-[2.5rem] border border-slate-200 bg-white p-8 shadow-sm lg:p-10", className)}>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Selected work</p>
@@ -27,7 +27,7 @@ export function WorkSection({ projects, className }: WorkSectionProps) {
         </a>
       </div>
 
-      <div className="mt-8 grid gap-5 md:grid-cols-3">
+      <div className="mt-8 grid gap-5 lg:grid-cols-3">
         {projects.map((project) => (
           <article key={project.title} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-6">
             <p className="text-sm font-medium uppercase tracking-[0.25em] text-slate-500">{project.meta}</p>

@@ -21,10 +21,12 @@ export default function WorkPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50 px-6 py-10 sm:px-8">
-      <div className="mx-auto max-w-5xl">
+    <div className="min-h-screen bg-slate-50">
+      <div className="mx-auto flex min-h-screen max-w-7xl flex-col px-4 py-4 sm:px-6 lg:px-8">
         <Navbar />
-        <WorkSection projects={projects} />
+        <main className="flex-1">
+          <WorkSection projects={projects} />
+        </main>
       </div>
     </div>
   );
