@@ -39,3 +39,14 @@ export function WorkSection({ projects, className }: WorkSectionProps) {
     </section>
   );
 }
+
+
+export function WorkPageSection({ projects }: WorkSectionProps) {
+  return (
+    <div className="bg-slate-50 px-4 py-8 sm:px-6 lg:px-8">
+      <div>
+        <WorkSection projects={projects} />
+      </div>
+    </div>
+  );
+}

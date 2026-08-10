@@ -4,6 +4,10 @@ type ContactSectionProps = {
   className?: string;
 };
 
+type ContactPageSectionProps = {
+  className?: string;
+};
+
 export function ContactSection({ className }: ContactSectionProps) {
   return (
     <footer id="contact" className={cn("rounded-[2.5rem] border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:p-10", className)}>
@@ -72,5 +76,15 @@ export function ContactSection({ className }: ContactSectionProps) {
         </div>
       </div>
     </footer>
+  );
+}
+
+export function ContactPageSection({ className }: ContactPageSectionProps) {
+  return (
+    <div className="bg-slate-50 px-4 py-8 sm:px-6 lg:px-8">
+      <div>
+        <ContactSection className={className} />
+      </div>
+    </div>
   );
 }

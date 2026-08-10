@@ -16,7 +16,7 @@ export function Navbar({ links = [
   { to: "/contact", label: "Contact" },
 ] }: NavbarProps) {
   return (
-    <nav className="mx-auto mb-6 flex w-full max-w-7xl items-center justify-between rounded-full border border-slate-200 bg-white/90 px-4 py-3 shadow-sm backdrop-blur sm:px-6">
+    <nav className="mb-6 flex w-full items-center justify-between rounded-full border border-slate-200 bg-white/90 px-4 py-3 shadow-sm backdrop-blur sm:px-6">
       <Link to="/" className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-900">
         Nanang Bee
       </Link>

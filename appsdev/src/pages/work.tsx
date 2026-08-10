@@ -1,8 +1,7 @@
-import { WorkSection } from "../components/sections/WorkSection";
-import { Navbar } from "../components/ui/Navbar";
+import { WorkPageSection } from "../components/sections/WorkSection";
 
 export default function WorkPage() {
-  const projects = [
+  return <WorkPageSection projects={[
     {
       title: "North Studio",
       description: "A calm dashboard experience for a design-led team with a clear focus on everyday workflows.",
@@ -18,16 +17,5 @@ export default function WorkPage() {
       description: "A lightweight content experience with thoughtful layouts and a strong editorial feel.",
       meta: "Content Design",
     },
-  ];
-
-  return (
-    <div className="min-h-screen bg-slate-50">
-      <div className="mx-auto flex min-h-screen max-w-7xl flex-col px-4 py-4 sm:px-6 lg:px-8">
-        <Navbar />
-        <main className="flex-1">
-          <WorkSection projects={projects} />
-        </main>
-      </div>
-    </div>
-  );
+  ]} />;
 }
