@@ -48,9 +48,10 @@ export function HomeSection() {
 
               </div>
             </div>
+             
 
 
-            <div className="mt-8 flex items-center gap-4">
+            <div className="mt-5 flex items-center gap-4">
               <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Featured work</p>
               <a href="/work" className="text-sm font-medium text-slate-600 transition hover:text-slate-900"> 
                 View all projects 

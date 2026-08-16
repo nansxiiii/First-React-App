@@ -21,14 +21,14 @@ export function ContactSection({ className }: ContactSectionProps) {
           <div className="mt-8 space-y-4 text-sm text-slate-700">
             <div>
               <p className="font-semibold text-slate-900">Email</p>
-              <a href="mailto:nanangbee9@gmail.com" className="text-slate-700 transition hover:text-slate-900">
-                nanangbee9@gmail.com
+              <a href="mailto:fayetajanlangit@gmail.com" className="text-slate-700 transition hover:text-slate-900">
+                fayetajanlangit@gmail.com
               </a>
             </div>
             <div>
               <p className="font-semibold text-slate-900">LinkedIn</p>
               <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" className="text-slate-700 transition hover:text-slate-900">
-                linkedin.com/in/nanangbee
+                linkedin.com/in/fayetajanlangit
               </a>
             </div>
             <div>
